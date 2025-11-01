@@ -1,0 +1,13 @@
+{
+  "owner": "",
+  "created_at": 1762026848.2150521,
+  "next_id": 2,
+  "todos": {
+    "1": {
+      "id": 1,
+      "title": "Buy beers tomorrow at 2pm",
+      "description": "Reminder to buy beers at 2pm",
+      "done": false
+    }
+  }
+}
